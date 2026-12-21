@@ -94,6 +94,31 @@
   transform: translateY(-1px);
 }
 
+.footer-contact {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.footer-contact-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.footer-contact-links {
+  margin-top: 0.5rem;
+}
+
+.footer-contact-links a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-contact-links a:hover {
+  text-decoration: underline;
+}
+
 @media (max-width: 768px) {
   .footer-bottom {
     flex-direction: column;
