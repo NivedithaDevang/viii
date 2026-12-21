@@ -8,7 +8,7 @@ export const Footer: React.FC = () => {
     <footer className="footer-luxury">
       <div className="footer-inner">
         <div className="footer-brand">
-          <span className="footer-viii"> THE VIII SALON</span>
+          <span className="footer-viii">THE VIII SALON</span>
           <p className="tagline">Beauty is endless. So are you.</p>
         </div>
 
@@ -18,6 +18,24 @@ export const Footer: React.FC = () => {
           <Link to="/services">Services</Link>
           <Link to="/booking">Book Appointment</Link>
           <Link to="/contact">Contact</Link>
+        </div>
+
+        <div className="footer-contact">
+          <p className="footer-contact-title">The VIII | Unisex Salon</p>
+          <p className="footer-address">
+            2nd Floor, No. 75, 100 Feet Ring Road,
+            <br />
+            Vysya Bank Colony, BTM Layout 2nd Stage,
+            <br />
+            Bengaluru, Karnataka – 560076
+          </p>
+          <p className="footer-contact-links">
+            <a href="tel:+916362429259">+91 63624 29259</a>
+            <span> | </span>
+            <a href="mailto:theviiisalon88@gmail.com">
+              theviiisalon88@gmail.com
+            </a>
+          </p>
         </div>
 
         <div className="footer-bottom">
