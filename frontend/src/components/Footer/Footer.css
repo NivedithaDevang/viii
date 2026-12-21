@@ -45,7 +45,7 @@
   justify-content: center;
   gap: 2.2rem;
   flex-wrap: wrap;
-  margin-bottom: 2.8rem;
+  margin-bottom: 2.2rem;
 }
 
 .footer-links a {
@@ -59,6 +59,60 @@
 
 .footer-links a:hover {
   color: var(--color-gold);
+}
+
+.footer-contact {
+  text-align: center;
+  margin: 0 auto 2.4rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(229, 185, 95, 0.16);
+  max-width: 520px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.footer-contact-title {
+  color: var(--color-gold);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.55rem;
+}
+
+.footer-address {
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.footer-contact-links {
+  margin-top: 0.9rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+.footer-contact-links a {
+  color: var(--color-gold) !important;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  transition: var(--transition-smooth);
+}
+
+.footer-contact-links a:hover {
+  color: #fff3c4 !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-contact-links span {
+  color: rgba(229, 185, 95, 0.35);
 }
 
 .footer-bottom {
@@ -94,31 +148,6 @@
   transform: translateY(-1px);
 }
 
-.footer-contact {
-  text-align: center;
-  margin-top: 1.5rem;
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-.footer-contact-title {
-  font-weight: 600;
-  margin-bottom: 0.25rem;
-}
-
-.footer-contact-links {
-  margin-top: 0.5rem;
-}
-
-.footer-contact-links a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.footer-contact-links a:hover {
-  text-decoration: underline;
-}
-
 @media (max-width: 768px) {
   .footer-bottom {
     flex-direction: column;
@@ -147,11 +176,30 @@
 
   .footer-links {
     gap: 0.75rem 1.1rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.8rem;
   }
 
   .footer-links a {
     font-size: 0.74rem;
+  }
+
+  .footer-contact {
+    padding-top: 1.4rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .footer-address {
+    font-size: 0.82rem;
+  }
+
+  .footer-contact-links {
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.84rem;
+  }
+
+  .footer-contact-links span {
+    display: none;
   }
 
   .footer-bottom {
